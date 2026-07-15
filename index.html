@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./img/heart-attack.png" type="image/x-icon">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./dist/bundle.js"defer></script>
+
+    <title>sistema de triagem médica</title>
+</head>
+<body>
+    <h1>Sistema de triagem médica</h1>
+    <br>
+    <label for="nome">Digite o nome do Paciente</label><br>
+    <input type="text" id="nome" placeholder="Nome"><br><br>
+
+    <label for="peso">Digite o peso do Paciente</label><br>
+    <input type="number" id="peso" placeholder="peso" ><br><br>
+
+    <label for="altura">Digite a altura do Paciente</label><br>
+    <input type="number" id="altura" placeholder="altura" ><br><br>
+
+    <label for="circCintura">Digite a circunferência da cintura do Paciente</label><br>
+    <input type="number" id="circCintura" placeholder="circCintura" ><br><br>
+
+    <label for="circQuadril">Digite a circunferência do quadril do Paciente</label><br>
+    <input type="number" id="circQuadril" placeholder="circQuadril" ><br><br>
+
+    <label for="genero">Digite o gênero do Paciente</label><br>
+    <select id="genero" placeholder="genero">
+        <option value="M">Masculino</option>
+        <option value="F">Feminino</option>
+    </select>
+    <br><br>
+    <button id="progPrincipal">verificar</button>
+    <br><br>
+
+    <div id="resposta"></div>
+    
+</body>
+</html>

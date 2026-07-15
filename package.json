@@ -1,0 +1,25 @@
+{
+  "name": "prog_classe03",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "webpack"
+  },
+  "keywords": [
+    "Node.js",
+    "Webpack",
+    "Jest",
+    "HTML",
+    "CSS",
+    "JS"
+  ],
+  "author": "Nicollas Filipe da Silveira",
+  "license": "MIT",
+  "description": "Sistema para triagem de Paciente-dev webpack",
+  "devDependencies": {
+    "just": "^0.1.8",
+    "webpack": "^5.108.4",
+    "webpack-cli": "^7.2.1"
+  }
+}

@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    text-align: center;
+    box-align: border-box;
+    background: linear-gradient(to right, rgb(16, 45, 68), rgb(73, 152, 184), rgb(176, 221, 247));
+    color: white;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+h1{
+    font-family: 'Segoe UI';
+    color:antiquewhite
+}
+
+input, button{
+    background-color: black;
+    border-radius: 8px;
+    text-align: center;
+    color: green;
+    padding: 8px;
+    font-size: 1.6rem;
+}
